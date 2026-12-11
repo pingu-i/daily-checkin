@@ -1,0 +1,31 @@
+name: Daily Checkin
+on:
+  schedule:
+    - cron: "0 1 * * *" # 北京时间 09:00
+  workflow_dispatch:
+permissions:
+  contents: write # 允许机器人把生成的 json 结果存回来
+jobs:
+  checkin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.10" }
+      - run: pip install -r requirements.txt
+      - name: Run Checkin
+        env:
+          JJ_COOKIE: ${{ secrets.JJ_COOKIE }}
+          TALKOP_COOKIE: ${{ secrets.TALKOP_COOKIE }}
+          WEIBO_COOKIE: ${{ secrets.WEIBO_COOKIE }}
+          SOSAD_COOKIE: ${{ secrets.SOSAD_COOKIE }}
+          PUSHDEER_KEY: ${{ secrets.PUSHDEER_KEY }}
+        run: python checkin.py
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/results.json
+          git diff --staged --quiet || git commit -m "更新签到结果 [skip ci]"
+          git push
