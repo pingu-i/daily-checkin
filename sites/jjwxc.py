@@ -8,4 +8,4 @@ def sign(cookie):
         if "signinfo" in res.text or "200" in res.text or "已签到" in res.text:
             return {"success": True, "message": "签到成功/今日已签"}
         return {"success": False, "message": "异地拦截，请更新Cookie"}
-    except: return {"success": False, "message": "网络错误"}
+    except Exception as e: return {"success": False, "message": f"网络错误: {str(e)}"}
