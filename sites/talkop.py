@@ -13,4 +13,4 @@ def sign(cookie):
             requests.get(api, headers=headers, timeout=15)
             return {"success": True, "message": "签到完成"}
         return {"success": False, "message": "令牌获取失败"}
-    except: return {"success": False, "message": "网络异常"}
+    except Exception as e: return {"success": False, "message": f"网络异常: {str(e)}"}
