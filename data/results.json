@@ -3,29 +3,29 @@
     "sites": {
       "JJ_COOKIE": {
         "name": "晋江文学城",
-        "success": false,
-        "message": "网络错误: 'latin-1' codec can't encode character '\\u2026' in position 400: ordinal not in range(256)",
-        "checked_at": "2026-12-11 14:09:32"
+        "success": true,
+        "message": "签到成功/今日已签",
+        "checked_at": "2026-12-11 14:25:48"
       },
       "TALKOP_COOKIE": {
         "name": "TalkOP论坛",
         "success": true,
-        "message": "签到完成",
-        "checked_at": "2026-12-11 14:09:33"
+        "message": "今日已签",
+        "checked_at": "2026-12-11 14:25:48"
       },
       "WEIBO_COOKIE": {
         "name": "微博超话",
-        "success": false,
-        "message": "未获取到超话，Cookie失效",
-        "checked_at": "2026-12-11 14:09:35"
+        "success": true,
+        "message": "总计9个超话，成功签到9个 (账号1: 成功4个, 已签5个 / 共9个)",
+        "checked_at": "2026-12-11 14:26:24"
       },
       "SOSAD_COOKIE": {
         "name": "废文网",
-        "success": false,
-        "message": "Cookie 失效或未登录",
-        "checked_at": "2026-12-11 14:09:35"
+        "success": true,
+        "message": "签到成功，连续82天，总计376天",
+        "checked_at": "2026-12-11 14:26:26"
       }
     },
-    "last_run": "2026-12-11 14:09:36"
+    "last_run": "2026-12-11 14:26:27"
   }
 }
