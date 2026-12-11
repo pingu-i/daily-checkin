@@ -1,0 +1,31 @@
+{
+  "2026-12-11": {
+    "sites": {
+      "JJ_COOKIE": {
+        "name": "晋江文学城",
+        "success": false,
+        "message": "网络错误",
+        "checked_at": "2026-12-11 14:04:04"
+      },
+      "TALKOP_COOKIE": {
+        "name": "TalkOP论坛",
+        "success": false,
+        "message": "网络异常",
+        "checked_at": "2026-12-11 14:04:04"
+      },
+      "WEIBO_COOKIE": {
+        "name": "微博超话",
+        "success": false,
+        "message": "未获取到超话，Cookie失效",
+        "checked_at": "2026-12-11 14:04:06"
+      },
+      "SOSAD_COOKIE": {
+        "name": "废文网",
+        "success": false,
+        "message": "异常: Invalid leading whitespace, reserved character(s), or return character(s) in header value: 'aws-waf-token=723e4a42-f2f4-4bbf-b857-d623d395d374:FAoAf39qFrIYUgAA:CR/Mcv1C766hsqMEqk/zvXqNGHdFTXiarfnKpivu/y53ykuvUeK/7VyhGifDRu/09/flC3TsoWp7mwybTqoKDk5X8Y/ipR3Dumchd/vakLdq4MwwaPblfh1d9NodVA81r/jodXi8orx99Gpb2vrH6Axn1i1zHx5QSRxu0eUxZ5smBTAsZ23B2eDrCD9r/y4+TZL2giWQInhbdDW1MEmiBQoyyiq7zx/AF70s7AlsHZ5sFjnFMMqDLj3X+grpgN5/ETHuYyhTYEja8rna60s9MBv4Fxu1FVZ4D/REznE0en6lijJ3bbQeCvUeMl8L0YB3DXwLChN4HPK2p23f2EKVpqMfZceeCpV1FcewuXHi4GZwLZ1tXw==; _ga=GA1.1.989694303.1796997349; remember_web_59ba36addc2b2f9401580f014c7f58ea4e30989d=eyJpdiI6IlJuSU5XR0ZCSmluZmkwQlVyV3ZFc2c9PSIsInZhbHVlIjoiNWlyLzBScnFna3JDRUZlYTdpSWVLREFOUk9ldy8zczN1V0I1M1J1cUNNQmlzUmtSQWRqaFlWdzNKWU8wRVk1UERlRXA1Q1c3M2lKeGVOMUtPNUVUNERMaGp1SWhUamhsSGJRcjFVN2x2V0RGcjluWGh5TUZEQXlwNTNwOXZMUUhwZVlVcGVxVVFUUlZWdS9rSnpRbW1yRVg0emIvbFNyelcxaTJ4c3kvVjIyNmk0Mk13czg0R2lBdXpYQVRYQjhHNFpHcW1nSWtoOElENXhjNnQzUkFWTStjR1JQMkphRlExdEhldEhEWDJhRT0iLCJtYWMiOiI4ZGY4MjczZmE3OTliMGRlODQ2YWRkN2VlOWU4MjJhODdiZDJlY2RkOTYxZWEyOWEzNzNhMjEwMTEyZDc4Y2JhIiwidGFnIjoiIn0%3D; sosad_session=eyJpdiI6IjFMSlhKSm8zOTJKK2hnclgxajFqblE9PSIsInZhbHVlIjoiVHNTUHM0MjQrK1VPeEtBdmIveFp5am5RakVwK2hJdnRnTGdnY3JyZVpaekhtVjBVcU5hMzZ5b0ZabFB5RGtYNCtZRHlodzJNdWpvTnNQaGtvVUFObDVMeGdIZk9tcXFrcWlIM0tmWHhqb1NJUU9NY1B1bHFXbVV2TEd0eENFVkoiLCJtYWMiOiIyMDQyYzczNDkzZDg5ODU5OTc5ODViYTJjNDg4OGEwNmRhYjg2MDIzZGIxYzU4NmVlMjk4YzE3YzRiNjE1ZTVhIiwidGFnIjoiIn0%3D; _ga_JBXTW7HJ1Q=GS2.1.s1796997348$o1$g1$t1796997379$j29$l0$h0\\n'",
+        "checked_at": "2026-12-11 14:04:06"
+      }
+    },
+    "last_run": "2026-12-11 14:04:09"
+  }
+}
