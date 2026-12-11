@@ -20,7 +20,8 @@ def main():
     # 遍历所有注册的网站
     for site in ALL_SITES:
         site_name, env_key, sign_func = site["name"], site["env_key"], site["func"]
-        cookie = os.environ.get(env_key, "")
+        raw_cookie = os.environ.get(env_key, "")
+        cookie = raw_cookie.strip().replace('\n', '').replace('\r', '')
         print(f"正在处理: {site_name} ...")
         
         try:
