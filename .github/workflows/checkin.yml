@@ -1,7 +1,7 @@
 name: Daily Checkin
 on:
   schedule:
-    - cron: "0 0 * * *" # 北京时间 08:00
+    - cron: "37 1 * * *" #37代表分钟，1代表UTC小时，换算北京时间是早上 9:37
   workflow_dispatch:
 permissions:
   contents: write # 允许机器人把生成的 json 结果存回来
