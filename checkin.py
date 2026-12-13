@@ -13,6 +13,24 @@ def send_push(msg):
         except: pass
 
 def main():
+    # ==========================================
+    # 🌟 新增：防重复运行检查
+    # ==========================================
+    today = datetime.datetime.now().strftime("%Y-%m-%d")
+    if os.path.exists(RESULTS_FILE):
+        try:
+            with open(RESULTS_FILE, "r", encoding="utf-8") as f:
+                existing_data = json.load(f)
+                if today in existing_data and "sites" in existing_data[today]:
+                    sites = existing_data[today]["sites"]
+                    # 只要发现今天所有网站都成功了，直接结束任务
+                    if all(site.get("success") is True for site in sites.values()):
+                        print(f"✅ 今天 ({today}) 的所有网站已经全部签到成功，跳过本次执行。")
+                        return
+        except Exception:
+            pass
+    # ==========================================
+    
     print("🚀 开始执行签到任务...")
     formatted_sites = {}
     msg_lines = []
@@ -21,6 +39,7 @@ def main():
     for site in ALL_SITES:
         site_name, env_key, sign_func = site["name"], site["env_key"], site["func"]
         raw_cookie = os.environ.get(env_key, "")
+        # 强制清洗 Cookie 里的换行和空格
         cookie = raw_cookie.strip().replace('\n', '').replace('\r', '')
         print(f"正在处理: {site_name} ...")
         
@@ -44,7 +63,6 @@ def main():
     send_push("每日签到报告\n" + "\n".join(msg_lines))
 
     # 把数据写入 JSON 文件
-    today = datetime.datetime.now().strftime("%Y-%m-%d")
     data = {}
     if os.path.exists(RESULTS_FILE):
         with open(RESULTS_FILE, "r", encoding="utf-8") as f:
