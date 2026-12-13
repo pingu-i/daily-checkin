@@ -1,8 +1,13 @@
 name: Daily Checkin
 on:
   schedule:
-    - cron: "37 1 * * *" #37代表分钟，1代表UTC小时，换算北京时间是早上 9:37
-  workflow_dispatch:
+    # 北京时间 09:17
+    - cron: "17 1 * * *"
+    # 北京时间 11:17 (早上如果漏跑，中午补跑)
+    - cron: "17 3 * * *"
+    # 北京时间 17:17 (如果前两次都漏跑，下午补跑)
+    - cron: "17 9 * * *"
+  workflow_dispatch: # 允许手动触发
 permissions:
   contents: write # 允许机器人把生成的 json 结果存回来
 jobs:
