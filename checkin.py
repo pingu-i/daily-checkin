@@ -13,9 +13,7 @@ def send_push(msg):
         except: pass
 
 def main():
-    # ==========================================
-    # 🌟 新增：防重复运行检查
-    # ==========================================
+    # === 增加防重复运行检查 ===
     today = datetime.datetime.now().strftime("%Y-%m-%d")
     if os.path.exists(RESULTS_FILE):
         try:
@@ -23,13 +21,18 @@ def main():
                 existing_data = json.load(f)
                 if today in existing_data and "sites" in existing_data[today]:
                     sites = existing_data[today]["sites"]
-                    # 只要发现今天所有网站都成功了，直接结束任务
                     if all(site.get("success") is True for site in sites.values()):
                         print(f"✅ 今天 ({today}) 的所有网站已经全部签到成功，跳过本次执行。")
                         return
-        except Exception:
-            pass
-    # ==========================================
+        except json.JSONDecodeError as e:
+            # 如果 JSON 文件格式损坏（比如之前下载时中断了），这里会打印出来
+            print(f"⚠️ 读取 results.json 失败: {e}，文件可能损坏。将继续执行今天的签到。")
+        except Exception as e:
+            # 捕获其他未知异常
+            print(f"⚠️ 读取 results.json 时发生未知错误: {e}。将继续执行今天的签到。")
+    # ==========================
+
+    print("🚀 开始执行签到任务...")
     
     print("🚀 开始执行签到任务...")
     formatted_sites = {}
