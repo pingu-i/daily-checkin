@@ -25,15 +25,11 @@ def main():
                         print(f"✅ 今天 ({today}) 的所有网站已经全部签到成功，跳过本次执行。")
                         return
         except json.JSONDecodeError as e:
-            # 如果 JSON 文件格式损坏（比如之前下载时中断了），这里会打印出来
             print(f"⚠️ 读取 results.json 失败: {e}，文件可能损坏。将继续执行今天的签到。")
         except Exception as e:
-            # 捕获其他未知异常
             print(f"⚠️ 读取 results.json 时发生未知错误: {e}。将继续执行今天的签到。")
     # ==========================
 
-    print("🚀 开始执行签到任务...")
-    
     print("🚀 开始执行签到任务...")
     formatted_sites = {}
     msg_lines = []
@@ -70,7 +66,8 @@ def main():
     if os.path.exists(RESULTS_FILE):
         with open(RESULTS_FILE, "r", encoding="utf-8") as f:
             try: data = json.load(f)
-            except: pass
+            except Exception as e: 
+                print(f"⚠️ 历史数据读取失败: {e}，将使用新数据覆盖。")
                 
     if today not in data: data[today] = {}
     data[today]["sites"] = formatted_sites
