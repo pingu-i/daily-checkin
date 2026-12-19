@@ -237,27 +237,27 @@
         "name": "晋江文学城",
         "success": false,
         "message": "异地拦截或未登录 (请刷新Cookie后再运行)",
-        "checked_at": "2026-12-19 11:09:28"
+        "checked_at": "2026-12-19 12:53:59"
       },
       "TALKOP_COOKIE": {
         "name": "TalkOP论坛",
-        "success": false,
-        "message": "令牌获取失败",
-        "checked_at": "2026-12-19 11:09:29"
+        "success": true,
+        "message": "签到完成",
+        "checked_at": "2026-12-19 12:54:00"
       },
       "WEIBO_COOKIE": {
         "name": "微博超话",
-        "success": false,
-        "message": "未获取到任何超话数据 (账号1: Cookie 无效或已过期)",
-        "checked_at": "2026-12-19 11:09:31"
+        "success": true,
+        "message": "总计10个超话，成功签到10个 (账号1: 成功10个, 已签0个 / 共10个)",
+        "checked_at": "2026-12-19 12:54:32"
       },
       "SOSAD_COOKIE": {
         "name": "废文网",
         "success": false,
-        "message": "异常: 'Response' object has no attribute 'status'",
-        "checked_at": "2026-12-19 11:09:32"
+        "message": "状态未变（HTTP 202），连续82天，总计384天",
+        "checked_at": "2026-12-19 12:54:34"
       }
     },
-    "last_run": "2026-12-19 11:09:33"
+    "last_run": "2026-12-19 12:54:35"
   }
 }
