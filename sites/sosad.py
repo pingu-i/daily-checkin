@@ -66,7 +66,7 @@ def sign(cookie):
         elif after_latest and re.search(r'秒|分|刚|just|second|minute|hour', after_latest, re.I) and before_total == after_total and after_total is not None:
             return {"success": True, "message": f"今日已签到，连续{after_cont}天（最新：{after_latest}）"}
         else:
-            return {"success": False, "message": f"状态未变（HTTP {q.status}），连续{after_cont}天，总计{after_total}天"}
+            return {"success": False, "message": f"状态未变（HTTP {q.status_code}），连续{after_cont}天，总计{after_total}天"}
             
     except Exception as e: 
         return {"success": False, "message": f"异常: {str(e)}"}
