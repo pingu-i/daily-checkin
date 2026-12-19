@@ -235,29 +235,29 @@
     "sites": {
       "JJ_COOKIE": {
         "name": "晋江文学城",
-        "success": true,
-        "message": "签到成功/今日已签",
-        "checked_at": "2026-12-19 06:24:35"
+        "success": false,
+        "message": "异地拦截或未登录 (请刷新Cookie后再运行)",
+        "checked_at": "2026-12-19 09:10:57"
       },
       "TALKOP_COOKIE": {
         "name": "TalkOP论坛",
         "success": false,
         "message": "令牌获取失败",
-        "checked_at": "2026-12-19 06:24:36"
+        "checked_at": "2026-12-19 09:10:58"
       },
       "WEIBO_COOKIE": {
         "name": "微博超话",
         "success": false,
         "message": "未获取到任何超话数据 (账号1: Cookie 无效或已过期)",
-        "checked_at": "2026-12-19 06:24:39"
+        "checked_at": "2026-12-19 09:11:00"
       },
       "SOSAD_COOKIE": {
         "name": "废文网",
         "success": false,
         "message": "异常: 'Response' object has no attribute 'status'",
-        "checked_at": "2026-12-19 06:24:41"
+        "checked_at": "2026-12-19 09:11:01"
       }
     },
-    "last_run": "2026-12-19 06:24:42"
+    "last_run": "2026-12-19 09:11:03"
   }
 }
