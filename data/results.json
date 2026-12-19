@@ -236,8 +236,8 @@
       "JJ_COOKIE": {
         "name": "晋江文学城",
         "success": false,
-        "message": "异地拦截或未登录 (请刷新Cookie后再运行)",
-        "checked_at": "2026-12-19 12:53:59"
+        "message": "异地拦截或未登录 (HTTP 200) 70003",
+        "checked_at": "2026-12-19 13:03:24"
       },
       "TALKOP_COOKIE": {
         "name": "TalkOP论坛",
@@ -253,11 +253,11 @@
       },
       "SOSAD_COOKIE": {
         "name": "废文网",
-        "success": false,
-        "message": "状态未变（HTTP 202），连续82天，总计384天",
-        "checked_at": "2026-12-19 12:54:34"
+        "success": true,
+        "message": "今日已签到，连续82天，总计384天（最新：10 小时前）",
+        "checked_at": "2026-12-19 13:03:26"
       }
     },
-    "last_run": "2026-12-19 12:54:35"
+    "last_run": "2026-12-19 13:03:27"
   }
 }
