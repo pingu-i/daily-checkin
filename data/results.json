@@ -404,5 +404,34 @@
       }
     },
     "last_run": "2026-12-24 07:30:24"
+  },
+  "2026-12-25": {
+    "sites": {
+      "JJ_COOKIE": {
+        "name": "晋江文学城",
+        "success": true,
+        "message": "签到成功/今日已签",
+        "checked_at": "2026-12-25 07:43:56"
+      },
+      "TALKOP_COOKIE": {
+        "name": "TalkOP论坛",
+        "success": true,
+        "message": "签到完成",
+        "checked_at": "2026-12-25 07:43:57"
+      },
+      "WEIBO_COOKIE": {
+        "name": "微博超话",
+        "success": true,
+        "message": "总计10个超话，成功签到10个 (账号1: 成功10个, 已签0个 / 共10个)",
+        "checked_at": "2026-12-25 07:44:34"
+      },
+      "SOSAD_COOKIE": {
+        "name": "废文网",
+        "success": true,
+        "message": "签到成功，连续85天，总计390天",
+        "checked_at": "2026-12-25 07:44:36"
+      }
+    },
+    "last_run": "2026-12-25 07:44:37"
   }
 }
