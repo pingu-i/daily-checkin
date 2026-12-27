@@ -462,5 +462,34 @@
       }
     },
     "last_run": "2026-12-26 07:22:23"
+  },
+  "2026-12-27": {
+    "sites": {
+      "JJ_COOKIE": {
+        "name": "晋江文学城",
+        "success": false,
+        "message": "异地拦截或未登录 (HTTP 200) ",
+        "checked_at": "2026-12-27 07:21:06"
+      },
+      "TALKOP_COOKIE": {
+        "name": "TalkOP论坛",
+        "success": false,
+        "message": "令牌获取失败",
+        "checked_at": "2026-12-27 07:21:06"
+      },
+      "WEIBO_COOKIE": {
+        "name": "微博超话",
+        "success": false,
+        "message": "未获取到任何超话数据 (账号1: Cookie 无效或已过期)",
+        "checked_at": "2026-12-27 07:21:08"
+      },
+      "SOSAD_COOKIE": {
+        "name": "废文网",
+        "success": true,
+        "message": "签到成功，连续87天，总计392天",
+        "checked_at": "2026-12-27 07:21:10"
+      }
+    },
+    "last_run": "2026-12-27 07:21:11"
   }
 }
