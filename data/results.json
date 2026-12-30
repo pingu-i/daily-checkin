@@ -554,9 +554,9 @@
     "sites": {
       "JJ_COOKIE": {
         "name": "晋江文学城",
-        "success": false,
-        "message": "异地拦截或未登录 (HTTP 200) 70003",
-        "checked_at": "2026-12-30 11:09:27"
+        "success": true,
+        "message": "签到成功/今日已签",
+        "checked_at": "2026-12-30 19:41:08"
       },
       "TALKOP_COOKIE": {
         "name": "TalkOP论坛",
@@ -577,6 +577,6 @@
         "checked_at": "2026-12-30 08:00:33"
       }
     },
-    "last_run": "2026-12-30 11:09:28"
+    "last_run": "2026-12-30 19:41:09"
   }
 }
